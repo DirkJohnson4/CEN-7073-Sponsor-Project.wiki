@@ -3,7 +3,18 @@ A business requirements specification (BRS) is a document that outlines the requ
 
 # Reading Notes
 ## SWEBOKwiki [Business or Mission Analysis]
-       -Must understand socio-economic, technical context, stakeholder needs, expectations, and requirements of a system of interest (SOI) before starting on the project. The purpose of an MA is to recognize an opportunity and take advantage of it. MA is used to define problem space, not solution space. This may include mathematical analysis, modeling, simulation, and visualization. Activities of the process steps include 1. Understanding the client company's mission statement. 2. Identify opportunities and gaps in the future of the project. 3. Evaluate solution space. 4. Perform modeling to analyze alternate solutions. 5. Define basic operational concept. 6. Evaluate and select the best alternative. 7. Provide feedback on feasibility, completion of the project, and further actions needed. 8. Define deployment, support, and retirement concept
+       -Must understand socio-economic, technical context, stakeholder needs, expectations, and requirements of a system of interest (SOI) before starting on the project. 
+       -The purpose of an MA is to recognize an opportunity and take advantage of it. 
+       -MA is used to define problem space, not solution space. This may include mathematical analysis, modeling, simulation, and visualization. 
+       -Activities of the process steps include 
+1. Understanding the client company's mission statement. 
+2. Identify opportunities and gaps in the future of the project. 
+3. Evaluate solution space. 
+4. Perform modeling to analyze alternate solutions. 
+5. Define basic operational concept. 
+6. Evaluate and select the best alternative. 
+7. Provide feedback on feasibility, completion of the project, and further actions needed. 
+8. Define deployment, support, and retirement concept
 
        -Summary: Mission Analysis (MA) is a process used to figure out the best way to solve a problem or take advantage of an opportunity. It looks at the context in which the problem or opportunity exists, as well as the goals and needs of the people affected by it. MA is done before deciding on a solution, and it helps to understand the problem and figure out the best way to solve it. The process includes looking at different options and choosing the one that works best for everyone involved. It is used in many different types of organizations and can involve using math, simulations, and other tools to figure out the best approach.
 
