@@ -40,10 +40,24 @@ A business requirements specification (BRS) is a document that outlines the requ
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst 
        -Step One: Make sure you take the time to understand your role in the project. Understand your stakeholders and their needs for the project. If coming in after the project has been started, review the project history so as to not suggest or work on old ideas that have been scrapped for better versions. Understand what works and what needs to be changed. 
-       -Step Two: Discuss and come to an understanding as to why the stakeholders need this product. Make sure the client and the dev team have an complete understanding of the expectations and work to reconcile any disagreements between the two parties. Ensure the business objectives are clear in order to define the scope of the project.
+       -Step Two: Discuss and come to an understanding as to why the stakeholders need this product. Make sure the client and the dev team have a complete understanding of the expectations and work to reconcile any disagreements between the two parties. Ensure the business objectives are clear in order to define the scope of the project.
        -Step Three: When defining the scope of the project, ensure a solution approach is laid out that determines the implementation of a solution that correlates to the primary business objectives. Review the scope with stakeholders until they are happy and agree with it. Ensure after the scope is defined, that it still makes sense for your team to continue with the project. 
        -Step Four: When formulating your business analysis plan, make sure to choose the most appropriate deliverables, given the agreed-upon scope, to ensure stakeholders feel involved in the project creation and their requirements are continuously being met.
 
-## 
+## Weigers book Ch. 4 The business analyst
+
+       -A business analyst is someone who analyses, documents, and verifies the needs of project stakeholders. They act as a communications bridge between the client and the development team. They decipher non-tech requirements laid out by the client and translate them to tech requirements the development team can work towards. Becoming a business analyst takes a lot of training and resources. 
+       -Business Analyst's Tasks: 
+       -1: Define the project's business requirements with help from the business or funding sponsor, product manager, or marketing manager.
+       -2: Develop plans to elicit, analyze, document, validate, and manage requirements throughout the project
+Ensure these plans align with the overall project plans and will help achieve the project goals.
+       -3: Identify project stakeholders and user classes, select representatives for each user class, enlist their participation and negotiate their responsibilities.
+       -4: Elicit requirements from users by using a variety of information-gathering techniques.
+       -5: Analyze requirements to look for derived and implicit requirements, identify gaps, reveal conflicting requirements, and confirm that all requirements are within scope.
+       -6: Document requirements in a well-organized and well-written manner.
+       -7: Communicate requirements effectively and efficiently to all parties using methods other than text such as visual analysis models, tables, mathematical equations, and prototypes.
+       -8: Lead requirements validation- Review designs and tests derived from the requirements, ensure that requirement statements possess the desired characteristics and that a solution based on the requirements will satisfy stakeholder needs.
+       -9: Facilitate requirements prioritization among stakeholders.
+       -10: Help create, review, and execute the project's requirements management plan, track the status of requirements throughout the software development life cycle, act as a leader and communicator, and turn vague customer notions into clear specifications.
 
 # My Business Analysis
