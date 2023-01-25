@@ -7,4 +7,32 @@ A business requirements specification (BRS) is a document that outlines the requ
 
        -Summary: Mission Analysis (MA) is a process used to figure out the best way to solve a problem or take advantage of an opportunity. It looks at the context in which the problem or opportunity exists, as well as the goals and needs of the people affected by it. MA is done before deciding on a solution, and it helps to understand the problem and figure out the best way to solve it. The process includes looking at different options and choosing the one that works best for everyone involved. It is used in many different types of organizations and can involve using math, simulations, and other tools to figure out the best approach.
 
+## 6.2  Stakeholder requirements definition process 
+       -
+
+## 9.3  Stakeholder requirements specification (StRS) document 
+       -Business Purpose: Should describe the reason and background for which the organization is pursuing new business or changing the current business. 
+        -Business Scope: Should define the business domain under consideration by identifying the business domain by name and defining the range of business activities included in the business domain concerned.
+        -Business Overview: Should describe major internal divisions and external entities of the business domain concerned and how they are interrelated.
+       -Stakeholders: Should be listed and described in how they will influence the organization and business or will be related to the development and operation of the system.
+       -Business Environment: Should define external and internal environmental factors that should be taken into consideration when understanding the new or existing business.
+       -Business Model: Should describe methods by which the business goal is expected to be achieved.
+       -Information Environment: Describes the overall strategy for organization-level decisions on common bases for multiple information systems, including project portfolio, long-term system plan, and database configuration.
+       -Business Processes: Procedures of business activities and possible system interfaces within the processes.
+       -Business Operational Policies and Rules: Logical propositions applied in conducting business processes.
+       -Business Operational Constraints: Conditions to be imposed in conducting business processes.
+       -Business Operation Modes: Methods to conduct the business operation in unsteady states, such as manual operation mode when the proposed system is not available.
+       -Business Operational Quality: Level of quality required for the business operation.
+       -Business Structure: Identifies and describes structures in the business relevant to the system, such as organizational structure, role and responsibility structures, geographic structures, and resource sharing structures.
+       -User Requirements: Include inputs, selections, and information observations needed by users, operators, and maintainers to perform tasks and outputs they require from the system.
+
+
+## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst 
+       -Step one: Make sure you take the time to understand your role in the project. Understand your stakeholders and their needs for the project. If coming in after the project has been started, review the project history so as to not suggest or work on old ideas that have been scrapped for better versions. Understand what works and what needs to be changed. 
+       -Step two: Discuss and come to an understanding as to why the stakeholders need this product. Make sure the client and the dev team have an complete understanding of the expectations and work to reconcile any disagreements between the two parties. Ensure the business objectives are clear in order to define the scope of the project.
+      -Step three: When defining the scope of the project, ensure a solution approach is laid out that determines the implementation of a solution that correlates to the primary business objectives. Review the scope with stakeholders until they are happy and agree with it. Ensure after the scope is defined, that it still makes sense for your team to continue with the project. 
+       -Step four: When formulating your business analysis plan, make sure to choose the most appropriate deliverables, given the agreed-upon scope, to ensure stakeholders feel involved in the project creation and their requirements are continuously being met.
+
+## 
+
 # My Business Analysis
