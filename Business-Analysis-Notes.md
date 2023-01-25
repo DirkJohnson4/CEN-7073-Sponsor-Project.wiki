@@ -7,10 +7,10 @@ A business requirements specification (BRS) is a document that outlines the requ
        -The purpose of an MA is to recognize an opportunity and take advantage of it. 
        -MA is used to define problem space, not solution space. This may include mathematical analysis, modeling, simulation, and visualization. 
        -Activities of the process steps include 
-1. Understanding the client company's mission statement. 
-2. Identify opportunities and gaps in the future of the project. 
-3. Evaluate solution space. 
-4. Perform modeling to analyze alternate solutions. 
+       -1. Understanding the client company's mission statement. 
+       -2. Identify opportunities and gaps in the future of the project. 
+       -3. Evaluate solution space. 
+       -4. Perform modeling to analyze alternate solutions. 
 5. Define basic operational concept. 
 6. Evaluate and select the best alternative. 
 7. Provide feedback on feasibility, completion of the project, and further actions needed. 
