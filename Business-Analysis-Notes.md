@@ -34,8 +34,7 @@ A business requirements specification (BRS) is a document that outlines the requ
         -Analyze the complete set of elicited requirements and identify and prioritize conflicting, missing, incomplete, ambiguous, inconsistent, incongruous or unverifiable requirements.
         -Resolve requirements problems, which includes requirements that cannot be realized or are impractical to achieve.
         -Establish with stakeholders that their requirements are expressed correctly, and confirm that stakeholder requirements are comprehensible to originators and that the resolution of conflict in the requirements has not corrupted or compromised stakeholder intentions.
-        -
-
+        
 
 ## 9.3  Stakeholder requirements specification (StRS) document 
        -Business Purpose: Should describe the reason and background for which the organization is pursuing new business or changing the current business. 
