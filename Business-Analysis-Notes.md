@@ -49,8 +49,7 @@ A business requirements specification (BRS) is a document that outlines the requ
        -A business analyst is someone who analyses, documents, and verifies the needs of project stakeholders. They act as a communications bridge between the client and the development team. They decipher non-tech requirements laid out by the client and translate them to tech requirements the development team can work towards. Becoming a business analyst takes a lot of training and resources. 
        -Business Analyst's Tasks: 
        -1: Define the project's business requirements with help from the business or funding sponsor, product manager, or marketing manager.
-       -2: Develop plans to elicit, analyze, document, validate, and manage requirements throughout the project
-Ensure these plans align with the overall project plans and will help achieve the project goals.
+       -2: Develop plans to elicit, analyze, document, validate, and manage requirements throughout the project and ensure these plans align with the overall project plans and will help achieve the project goals.
        -3: Identify project stakeholders and user classes, select representatives for each user class, enlist their participation and negotiate their responsibilities.
        -4: Elicit requirements from users by using a variety of information-gathering techniques.
        -5: Analyze requirements to look for derived and implicit requirements, identify gaps, reveal conflicting requirements, and confirm that all requirements are within scope.
