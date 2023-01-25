@@ -59,4 +59,21 @@ A business requirements specification (BRS) is a document that outlines the requ
        -9: Facilitate requirements prioritization among stakeholders.
        -10: Help create, review, and execute the project's requirements management plan, track the status of requirements throughout the software development life cycle, act as a leader and communicator, and turn vague customer notions into clear specifications.
 
+       -Essential Analyst Skills: 
+       -1: Develop effective listening skills, including active listening, eliminating distractions, maintaining an attentive posture and eye contact, and restating key points to confirm understanding. Learn how to read between the lines to detect what stakeholders might be hesitant to say. 
+       -2: Develop interviewing and questioning skills to surface essential requirements information and probe for error conditions and system response.
+       -3: Develop the ability to think on your feet, ask good questions, listen clearly, and quickly come up with the next smart thing to say or ask.
+       -4: Develop analytical skills to think at both high and low levels of abstraction, understand complex information, solve hard problems, reconcile conflicts, separate user wants from underlying needs, and distinguish solution ideas from requirements. 
+       -5: Develop systems thinking skills to understand the big picture, check requirements against the whole enterprise, business environment and application, and understand interactions and relationships among people, processes and technology.
+       -6: Develop learning skills to learn new material quickly, translate knowledge into practice efficiently, be efficient and critical readers, and be honest about what is not known.
+       -7: Develop facilitation skills to facilitate requirements discussions and elicitation sessions and encourage collaboration and negotiation among stakeholders.
+       -8: Develop leadership skills to influence stakeholders to move in a certain direction to accomplish a common goal, understand negotiation techniques, resolve conflicts, and make decisions.
+       -9: Develop observational skills to detect comments made in passing that might turn out to be significant, and by watching a user perform a job or use a current application to detect subtleties that the user might not think to mention.
+       -10: Develop strong communication skills, including the ability to express complex ideas clearly, both in written form and verbally, and to write for multiple audiences, including customers and developers.
+       -11: Develop organizational skills to contend with a vast array of jumbled information gathered during elicitation and analysis, and to structure information into a coherent whole.
+       -12: Develop modeling skills to use a variety of models ranging from flowcharts to UML notations, and know when to select specific models based on how they add value.
+       -13: Develop interpersonal skills to work with individuals in diverse job functions and at all levels of the organization, speak the language of the audience being spoken to, and work with virtual teams.
+       -14: Develop creativity to invent potential requirements for customers to consider, conceive innovative product capabilities, imagine new markets and business opportunities, and think of ways to surprise and delight customers.
+
+
 # My Business Analysis
