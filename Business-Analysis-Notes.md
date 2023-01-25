@@ -39,10 +39,10 @@ A business requirements specification (BRS) is a document that outlines the requ
 
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst 
-       -Step one: Make sure you take the time to understand your role in the project. Understand your stakeholders and their needs for the project. If coming in after the project has been started, review the project history so as to not suggest or work on old ideas that have been scrapped for better versions. Understand what works and what needs to be changed. 
-       -Step two: Discuss and come to an understanding as to why the stakeholders need this product. Make sure the client and the dev team have an complete understanding of the expectations and work to reconcile any disagreements between the two parties. Ensure the business objectives are clear in order to define the scope of the project.
-       -Step three: When defining the scope of the project, ensure a solution approach is laid out that determines the implementation of a solution that correlates to the primary business objectives. Review the scope with stakeholders until they are happy and agree with it. Ensure after the scope is defined, that it still makes sense for your team to continue with the project. 
-       -Step four: When formulating your business analysis plan, make sure to choose the most appropriate deliverables, given the agreed-upon scope, to ensure stakeholders feel involved in the project creation and their requirements are continuously being met.
+       -Step One: Make sure you take the time to understand your role in the project. Understand your stakeholders and their needs for the project. If coming in after the project has been started, review the project history so as to not suggest or work on old ideas that have been scrapped for better versions. Understand what works and what needs to be changed. 
+       -Step Two: Discuss and come to an understanding as to why the stakeholders need this product. Make sure the client and the dev team have an complete understanding of the expectations and work to reconcile any disagreements between the two parties. Ensure the business objectives are clear in order to define the scope of the project.
+       -Step Three: When defining the scope of the project, ensure a solution approach is laid out that determines the implementation of a solution that correlates to the primary business objectives. Review the scope with stakeholders until they are happy and agree with it. Ensure after the scope is defined, that it still makes sense for your team to continue with the project. 
+       -Step Four: When formulating your business analysis plan, make sure to choose the most appropriate deliverables, given the agreed-upon scope, to ensure stakeholders feel involved in the project creation and their requirements are continuously being met.
 
 ## 
 
