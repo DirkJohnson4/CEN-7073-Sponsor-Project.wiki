@@ -1,3 +1,7 @@
+# Title: Stakeholders Requirements Specification (StRS) Document for Valenti's Barbershop Client Scheduling Program
+
+# Revision Notice: This is the initial version of the StRS document for the Valenti's Barbershop Client Scheduling Program.
+
 # Business Purpose:
 Valenti's Barbershop is pursuing a new appointment scheduling system to improve its customer experience, increase operational efficiency, and optimize its appointment booking process. The proposed system is expected to provide a user-friendly platform for clients to schedule appointments, help the barbershop to keep track of their appointments and enable the barbershop to send appointment reminders and confirmations.
 
