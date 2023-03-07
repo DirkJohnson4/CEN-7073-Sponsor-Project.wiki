@@ -51,9 +51,15 @@ The system functions shall be aligned to these structures to support future stru
 The Valenti's Barbershop Scheduling System shall meet the following user requirements:
 
 Users shall be able to select the desired service and the barber.
+
 Users shall be able to view their appointment history.
+
 Users shall be able to cancel or reschedule their appointments.
+
 Operators shall be able to view the list of appointments for a given day.
+
 Operators shall be able to modify the appointment schedule.
+
 The system shall generate an automatic confirmation email or text message for the scheduled appointment.
+
 The system shall generate an automatic reminder email or text message 24 hours before the scheduled appointment.
