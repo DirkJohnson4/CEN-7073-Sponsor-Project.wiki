@@ -21,3 +21,5 @@ A stakeholder is anyone who will use or be affected by the use of the finished p
 -Business Rules: Constraints that the business places that force changes to be made to processes.
 -Operational Environment: Constraints on the software that originates due to the environment in which the software will be used.
 -Organizational Environment: Software should aim to adjust to the business and not attempt to significantly change how the business operates.
+
+[User Chararcteristics](https://github.com/DirkJohnson4/CEN-7073-Sponsor-Project/wiki/User-Characteristics)
