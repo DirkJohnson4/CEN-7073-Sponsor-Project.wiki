@@ -1,5 +1,7 @@
 ## General Techniques
+
 Requirements elicitation has many forms. 
+
 -Interviews: The traditional form of requirements elicitation. In-person or online interviews where questions are asked to the client to determine their expectations and wants for the project.
 -Scenarios: A technique where questions such as "what if" and "how is this done" are asked. Use cases are a common form of scenario requirements elicitation.
 -Prototypes: A bare-bones mock-up of what the project is expected to look like is made in conjunction with client feedback to ensure visual confirmation of features and designs.
